@@ -1,0 +1,11 @@
+name: JackOfHearts
+version: '1.0'
+main: id.vellzy.JackOfHearts
+api-version: '26.4'
+commands:
+  joh:
+    description: Game Jack of Hearts
+    usage: /joh <join|leave|tebak|start|stop|setlobby|addcell|clearcells|buildmap>
+permissions:
+  joh.admin:
+    default: op
